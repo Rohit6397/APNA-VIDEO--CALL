@@ -9,7 +9,9 @@ A real-time video calling web application built using WebRTC.
 
 ## Tech Stack
 **Frontend:** React, CSS
+
 **Backend:** Node.js, Express.js
+
 **Real-time Communication:** WebRTC, Socket.io
 
 ## Getting Started
