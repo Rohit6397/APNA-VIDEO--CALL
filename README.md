@@ -20,7 +20,6 @@ cd backend
 npm install
 npm start
 ```
-
 ### Frontend
 ```bash
 cd frontend
