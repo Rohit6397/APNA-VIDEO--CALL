@@ -5,7 +5,7 @@ A real-time video calling web application built using WebRTC.
 ## Features
 - 🎥 Real-time video & audio calling
 - 🔗 Peer-to-peer connection
-- 💬 (agar chat feature hai toh likho)
+- 💬 Real-time text chat during call
 
 ## Tech Stack
 **Frontend:** React, CSS
