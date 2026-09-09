@@ -8,8 +8,9 @@ A real-time video calling web application built using WebRTC.
 - 💬 (agar chat feature hai toh likho)
 
 ## Tech Stack
-**Frontend:** (React? Plain JS? batao)
-**Backend:** Node.js
+**Frontend:** React, CSS
+**Backend:** Node.js, Express.js
+**Real-time Communication:** WebRTC, Socket.io
 
 ## Getting Started
 
@@ -18,3 +19,11 @@ A real-time video calling web application built using WebRTC.
 cd backend
 npm install
 npm start
+```
+
+### Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
